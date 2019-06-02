@@ -1,3 +1,5 @@
+https://play.google.com/store/apps/details?id=com.pale_cosmos.helu
+
 'HELU' PRIVACY-POLICY 개인정보의 처리 목적 ‘HELU’는 개인정보를 처리하고 있으며, 다음의 목적 이외의 용도로는 이용하지 않습니다.
 
 이 앱은 사용자가 위치 공유 기능을 이용할 시 그 데이터를 서버에 저장합니다. 개인정보처리 위탁 'HELU'는 타 업체에 개인정보처리를 위탁하지 않습니다.
